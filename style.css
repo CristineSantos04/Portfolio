@@ -5,16 +5,31 @@
     list-style: none;
 }
 
-
-
-
-
-
-
 body {
     font-family: "Inter", sans-serif;
     background-color: #240707;
     color: #ffffff;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a,
+button {
+    transition: all 300ms;
+}
+
+button {
+    cursor: pointer;
 }
 
 a {
@@ -24,12 +39,15 @@ a {
 header {
     background-color: #471212;
     padding: 16px;
+}
+
+.header {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-header>a {
+header a {
     font-size: 32px;
 }
 
@@ -37,9 +55,18 @@ header ul {
     display: none;
 }
 
+header ul a{
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
 header button {
     background: none;
 
+}
+
+header ul a:hover {
+    background-color: #389FAC;
 }
 
 main {
@@ -48,9 +75,6 @@ main {
     margin-top: 48px;
     margin-bottom: 72px;
 }
-
-
-
 
 main h2 {
     font-size: 32px;
@@ -110,6 +134,10 @@ article a {
     text-align: center;
 }
 
+article a:hover {
+    background-color: #2d0909;
+    color: #ffffff;
+}
 
 section form {
     background-color: #4e0f0f;
@@ -121,35 +149,36 @@ section form {
     display: flex;
     flex-direction: column;
     gap: 16px;
-
-
 }
 
-div {
+form div {
     display: flex;
     flex-direction: column;
     gap: 8px;
 
 }
 
-label{
+
+
+label {
     font-size: 14px;
 }
 
-input, textarea{
+input,
+textarea {
     border: 2px solid #602D2D;
     border-radius: 24px;
     padding: 16px;
     background-color: #602D2D;
 }
 
-textarea{
+textarea {
     height: 128px;
     font-family: inherit;
 }
 
 
-button{
+button {
     background-color: #602D2D;
     height: 48px;
     border-radius: 24px;
@@ -158,20 +187,74 @@ button{
     color: #ffffff;
     font-weight: 600;
 }
+
+button:hover {
+    background-color: #22626b;
+}
+
+
 footer {
     background-color: #471212;
     padding: 20px;
 
 }
 
-footer ul{
+footer ul {
     display: flex;
     gap: 8px;
     justify-content: center;
-    
+
 }
 
-p{
+p {
     text-align: center;
     margin-top: 8px;
+}
+
+@media(min-width:768px) {
+    header button {
+        display: none;
+    }
+
+    header ul {
+        display: flex;
+        gap: 16px;
+    }
+
+    #hero img {
+        display: block;
+        height: 323px;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 32px;
+    }
+
+    h2 span {
+        color: #c70505;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    #hero {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+    }
+
+    #hero div {
+        max-width: 500px;
+    }
+
+    #projetos ul {
+        display: flex;
+        gap: 16px;
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
 }
