@@ -46,27 +46,25 @@ header {
     justify-content: space-between;
     align-items: center;
 }
-
-header a {
-    font-size: 32px;
-}
-
 header ul {
     display: none;
 }
 
-header ul a{
+header ul a {
+    font-size: 18px;
     padding: 8px 16px;
     border-radius: 4px;
+}
+
+
+.header > a {
+    font-size: 32px;
+    font-weight: bold;
 }
 
 header button {
     background: none;
 
-}
-
-header ul a:hover {
-    background-color: #389FAC;
 }
 
 main {
@@ -189,7 +187,7 @@ button {
 }
 
 button:hover {
-    background-color: #22626b;
+    background-color: #2b0d0d;
 }
 
 
@@ -206,7 +204,7 @@ footer ul {
 
 }
 
-p {
+footer p {
     text-align: center;
     margin-top: 8px;
 }
