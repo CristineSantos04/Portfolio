@@ -193,20 +193,33 @@ button:hover {
 
 footer {
     background-color: #471212;
-    padding: 20px;
+    padding: 20px 16px;
+}
 
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 footer ul {
     display: flex;
-    gap: 8px;
-    justify-content: center;
+    gap: 12px;
+}
 
+footer ul img {
+    width: 32px;
+    height: 32px;
+    transition: transform 300ms;
+}
+
+footer ul img:hover {
+    transform: scale(1.1);
 }
 
 footer p {
-    text-align: center;
-    margin-top: 8px;
+    margin: 0;
+    font-size: 14px;
 }
 
 @media(min-width:768px) {
